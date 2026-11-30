@@ -44,6 +44,15 @@ Las medidas (25–45 mm × 6 mm) y las envolventes de las radios (UV-K5 V3 115 �
 3. Con el walki puesto, comprueba que su base no toque la rótula.
 4. **No hay prueba de carga de la tuerca reforzada**: ensáyala con lastre antes de colgar la antena y usa retención secundaria.
 
+## Verificación eléctrica en el montaje final
+
+- Repite la medición con la radio y el mango definitivos colocados. Deja la radio apagada y desconecta su coaxial para conectar el VNA.
+- Fija el coaxial con holgura suficiente respecto a la antena y al operador, y con alivio de tensión en el conector y en el punto de sujeción.
+- Compara el montaje en trípode y en mano manteniendo la ruta del coaxial. Después repite con el mismo soporte y otra ruta para comprobar por separado la influencia del cable.
+- Anota qué soporte, radio y ruta se usaron en cada medida.
+
+Método adaptado de [antena de lazo](https://www.sarcnet.org/loop-antenna.html) y [líneas de alimentación y baluns](https://www.sarcnet.org/feed-lines-and-baluns.html) de SARCNET.
+
 ## Consejos
 
 - **Impresión:** soportes bajo la placa y bajo la viga; relleno alto (60–100 %) o paredes extra en la viga y en la zona del trípode.
